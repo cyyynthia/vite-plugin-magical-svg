@@ -111,6 +111,24 @@ import MySvg from './assets/icon.svg?sprite=inline' // Special sprite, inlined i
 import fileUrl from './assets/icon.svg?file' // Works like .png and other file imports
 ```
 
+### TypeScript with React
+
+For the `react` and `react-jsx` targets, add the React declarations **before**
+`vite/client` in your `vite-env.d.ts` so plain SVG imports use component props:
+
+```ts
+/// <reference types="vite-plugin-magical-svg/react" />
+/// <reference types="vite/client" />
+```
+
+```tsx
+import Icon from './icon.svg'
+import iconUrl from './icon.svg?file'
+
+const icon = <Icon width={32} height={32} style={{ color: 'teal' }} />
+const image = <img src={iconUrl} alt="" />
+```
+
 ### SVG processing
 ```xml
 <svg viewBox='0 0 250 250'>

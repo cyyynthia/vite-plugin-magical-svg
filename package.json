@@ -21,6 +21,7 @@
 		"README.md",
 		"LICENSE",
 		"dist",
+		"react.d.ts",
 		"runtime"
 	],
 	"type": "module",
@@ -33,6 +34,9 @@
 			"types": "./dist/index.d.ts",
 			"import": "./dist/index.js",
 			"require": "./dist/index.cjs"
+		},
+		"./react": {
+			"types": "./react.d.ts"
 		},
 		"./runtime/*.js": "./runtime/*.js",
 		"./package.json": "./package.json"
